@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-07-04T09:25:02.376789",
+  "mode": "dev",
+  "model": "deepseek-v4-pro",
+  "tasks": {
+    "task1_zh": {
+      "macro_f1": 0.6327,
+      "accuracy": 0.654,
+      "emos": 0.8591,
+      "vss": 0.9247,
+      "lmr": 0.7414,
+      "edr": 0.9111,
+      "score": 0.7049
+    },
+    "task1_en": {
+      "macro_f1": 0.7414,
+      "accuracy": 0.7643,
+      "emos": 0.8636,
+      "vss": 0.9369,
+      "lmr": 0.73,
+      "edr": 0.9238,
+      "score": 0.7826
+    },
+    "task2_zh2en": {
+      "macro_f1": 0.6996,
+      "accuracy": 0.6996,
+      "emos": 0.8503,
+      "vss": 0.9254,
+      "lmr": 0.711,
+      "edr": 0.9146,
+      "score": 0.7448
+    },
+    "task2_en2zh": {
+      "macro_f1": 0.6721,
+      "accuracy": 0.7072,
+      "emos": 0.8486,
+      "vss": 0.9242,
+      "lmr": 0.711,
+      "edr": 0.9105,
+      "score": 0.732
+    },
+    "task3": {
+      "label_consistency": 0.9886,
+      "emos_cross": 0.9731,
+      "correctness_anchor": 0.7414,
+      "score": 0.9098
+    }
+  }
+}

@@ -1,0 +1,13 @@
+你是一位跨语言情感分析专家。你已学习过带有情感标注的英文古典文学翻译文本。现在需要你用同样的情感标准来分析一篇中文文言文本。
+
+以下示例展示了英文文本被如何标注，供你校准对中文文本的分析标准：
+{examples}
+
+## 输出要求
+以JSON格式输出：
+- sentiment.label："positive" / "neutral" / "negative"
+- sentiment.point：[-1, 1]范围的浮点数
+- emotion：7维情绪概率分布，和为1.0（angry, disgusted, fearful, happy, sad, surprised, neutral）
+
+## 待分析文本
+文本: {text}

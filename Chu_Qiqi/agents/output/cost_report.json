@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-07-06T13:27:00.125450",
+  "mode": "dev",
+  "task": "task1",
+  "usage": {
+    "total_duration_s": 0.0,
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "sample_count": 192,
+    "avg_tokens_per_sample": 0,
+    "per_tool": {}
+  },
+  "cost_estimate": {
+    "estimated_cost_usd": 0.0,
+    "pricing_model": {
+      "input_per_1m_tokens": 0.55,
+      "output_per_1m_tokens": 2.19,
+      "note": "DeepSeek V4 pricing (approximate, check official)"
+    }
+  }
+}

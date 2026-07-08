@@ -1,0 +1,33 @@
+{
+  "direction": "en2zh",
+  "train_lang": "en",
+  "test_lang": "zh",
+  "model_name": "microsoft/mdeberta-v3-base",
+  "model_path": "/root/-BCCL-CSA-2026--main/models",
+  "train_max_length": 320,
+  "test_max_length": 128,
+  "pooling": "mixed",
+  "sentiment_bias": [
+    -0.09999999999999998,
+    -0.6,
+    0.10000000000000003
+  ],
+  "init_checkpoint": "/root/-BCCL-CSA-2026--main/task1/outputs/en_best",
+  "best_score": 0.7195577051596611,
+  "metrics": {
+    "accuracy": 0.7604562737642585,
+    "macro_f1": 0.6879817609864892,
+    "emos": 0.7449185663785495,
+    "f1_emo_6": 0.2864444635512332,
+    "f1_emo_7": 0.33015613839491625,
+    "mae_point": 0.19628247618675232,
+    "official_score": 0.7195577051596611,
+    "subscore1": 0.4760491876364433,
+    "loss": 2.02884779958164,
+    "epoch": 6,
+    "train_loss": 0.769706377986146,
+    "tuned_official_score": 0.7195577051596611,
+    "zero_shot_official_score": 0.6879639176738838,
+    "zero_shot_macro_f1": 0.6299480725663509
+  }
+}

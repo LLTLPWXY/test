@@ -1,0 +1,24 @@
+{
+  "evaluation_time": "2026-07-08T08:44:52.425632",
+  "model": "XLM-RoBERTa-base Student (教师: Qwen2.5-1.5B)",
+  "model_path": "D:\\WPS work\\2026实训\\-BCCL-CSA-2026--main\\outputs\\student_model",
+  "data": {
+    "zh_dev": 263,
+    "en_dev": 263,
+    "pairs": 782
+  },
+  "task1": {
+    "zh_score": 0.730440078179467,
+    "en_score": 0.7000060904321918,
+    "average": 0.7152
+  },
+  "task2": {
+    "macro_f1_gap": 0.023,
+    "emos_gap": 0.0353
+  },
+  "task3": {
+    "label_consistency": 0.7289002557544757,
+    "emos_cross": 0.8599199751010177,
+    "task3_score": 0.5495360948320955
+  }
+}

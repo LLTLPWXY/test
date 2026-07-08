@@ -1,0 +1,16 @@
+{
+  "model_name": "microsoft/mdeberta-v3-base",
+  "model_path": "/root/-BCCL-CSA-2026--main/models",
+  "zh_max_length": 128,
+  "en_max_length": 320,
+  "fuse_predictions": true,
+  "best_score": 0.9452471493768149,
+  "metrics": {
+    "label_consistency": 1.0,
+    "emos_cross": 1.000000003626138,
+    "correctness_anchor": 0.8174904942965779,
+    "official_score": 0.9452471493768149,
+    "epoch": 9,
+    "train_loss": 0.4603016128396744
+  }
+}

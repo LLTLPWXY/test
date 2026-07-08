@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-07-08T09:23:59.136829",
+  "mode": "dev",
+  "model": "deepseek-v4-pro",
+  "fs_strategy": "book_diverse",
+  "prompt_set": "consistency",
+  "num_votes": 1,
+  "limit": 0,
+  "tasks": {
+    "task3": {
+      "label_consistency": 0.981,
+      "emos_cross": 0.9658,
+      "emos_cross_vss": 0.992,
+      "emos_cross_lmr": 0.9125,
+      "emos_cross_edr": 0.9929,
+      "correctness_anchor": 0.8099,
+      "score": 0.9251,
+      "zh_macro_f1": 0.6888,
+      "en_macro_f1": 0.7453,
+      "zh_accuracy": 0.7224,
+      "en_accuracy": 0.7643
+    }
+  }
+}

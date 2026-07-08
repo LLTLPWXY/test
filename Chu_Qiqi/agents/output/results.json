@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-07-06T13:27:00.120660",
+  "mode": "dev",
+  "model": "deepseek-v4-pro",
+  "architecture": "LangChain-Agentic",
+  "tasks": {
+    "task1_zh": {
+      "macro_f1": 0.5269,
+      "accuracy": 0.5437,
+      "emos": 0.8155,
+      "vss": 0.8997,
+      "lmr": 0.6654,
+      "edr": 0.8815,
+      "score": 0.6168
+    },
+    "task1_en": {
+      "macro_f1": 0.651,
+      "accuracy": 0.6616,
+      "emos": 0.8321,
+      "vss": 0.9179,
+      "lmr": 0.673,
+      "edr": 0.9052,
+      "score": 0.7074
+    }
+  }
+}

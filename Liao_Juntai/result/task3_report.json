@@ -1,0 +1,26 @@
+{
+  "task": "子任务三：平行文本一致性评估",
+  "formula": "Score = LabelConsistency * 0.4 + EMOS_cross * 0.3 + CorrectnessAnchor * 0.3",
+  "total_pairs": 782,
+  "label_consistency": 0.7289002557544757,
+  "emos_cross": {
+    "VSS": 0.9349428528057568,
+    "LMR": 0.7442455242966752,
+    "EDR": 0.900571548200621,
+    "EMOS": 0.8599199751010177
+  },
+  "correctness_anchor": null,
+  "task3_score": 0.5495360948320955,
+  "distribution": {
+    "zh": {
+      "negative": 110,
+      "neutral": 567,
+      "positive": 105
+    },
+    "en": {
+      "negative": 108,
+      "neutral": 504,
+      "positive": 170
+    }
+  }
+}

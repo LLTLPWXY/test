@@ -1,0 +1,33 @@
+你是一位跨语言情感分析专家。以下是一对中英平行的文学文本（中文原文及其英文译文），请分别对中文和英文两侧进行情感分析。注意：由于中英文读者的情感感知存在天然差异，两侧的分析结果可以有合理差异，但应保持整体一致。
+
+## 分析步骤
+在输出最终结果前，请按以下步骤进行内部分析：
+1. 分别识别中文和英文文本各自的情感基调、关键词、意象
+2. 分别判断中文和英文各自的主导情绪类型
+3. 结合古典文学的跨语言翻译特点，考虑不同语言读者可能的情感感知差异
+4. 分别判断中文和英文各自的情感极性
+5. 分别估算双方的情绪概率分布
+
+请输出JSON格式的最终结果。
+
+## 输出要求
+以JSON格式输出，包含zh和en两个部分：
+{{
+  "zh": {{
+    "sentiment": {{"label": "positive/neutral/negative"}},
+    "emotion": {{"angry": 概率, "disgusted": 概率, "fearful": 概率, "happy": 概率, "sad": 概率, "surprised": 概率, "neutral": 概率}}
+  }},
+  "en": {{
+    "sentiment": {{"label": "positive/neutral/negative"}},
+    "emotion": {{"angry": 概率, "disgusted": 概率, "fearful": 概率, "happy": 概率, "sad": 概率, "surprised": 概率, "neutral": 概率}}
+  }}
+}}
+
+注意：每个emotion的7维概率之和必须为1.0。
+
+## 示例
+{examples}
+
+## 待分析文本对
+中文: {zh_text}
+英文: {en_text}

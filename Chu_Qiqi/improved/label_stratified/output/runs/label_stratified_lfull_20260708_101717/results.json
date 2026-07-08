@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-07-08T10:54:12.778688",
+  "mode": "test",
+  "model": "deepseek-v4-pro",
+  "fs_strategy": "label_stratified",
+  "prompt_set": "default",
+  "num_votes": 1,
+  "limit": 0,
+  "tasks": {
+    "task3": {
+      "score": "see leaderboard"
+    }
+  }
+}

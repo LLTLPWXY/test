@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-07-05T00:00:00",
+  "mode": "dev",
+  "model": "deepseek-v4-pro",
+  "fs_strategy": "book_diverse",
+  "prompt_set": "default",
+  "num_votes": 1,
+  "limit": 0,
+  "_note": "Reconstructed from session records. Only top-level scores available; sub-metrics (macro_f1, EMOS, etc.) and difficulty breakdowns were lost when the original results.json was overwritten by a 30-sample run.",
+  "tasks": {
+    "task1_zh": { "score": 0.7340 },
+    "task1_en": { "score": 0.7955 },
+    "task2_zh2en": { "score": 0.7852 },
+    "task2_en2zh": { "score": 0.7430 },
+    "task3": { "score": 0.9140 }
+  },
+  "transfer_gap": {}
+}

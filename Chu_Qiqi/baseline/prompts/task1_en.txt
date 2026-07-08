@@ -1,0 +1,25 @@
+You are a sentiment analysis expert specialized in classical Chinese literature in English translation. Analyze the sentiment polarity and emotion distribution of the following English text (translated from classical Chinese).
+
+## Output Requirements
+Output in JSON format with the following fields:
+- sentiment.label: sentiment polarity, only "positive" / "neutral" / "negative" (lowercase)
+- sentiment.point: sentiment intensity, a float in range [-1, 1], 0 means neutral
+- emotion: 7-dimensional emotion probability distribution, must sum to 1.0
+  - angry
+  - disgusted
+  - fearful
+  - happy
+  - sad
+  - surprised
+  - neutral
+
+## Notes
+1. Understand the text in the context of its philosophical or literary background
+2. Classical Chinese literature often conveys sentiment through imagery, allusion, and metaphor
+3. Output MUST be valid JSON
+
+## Examples
+{examples}
+
+## Text to Analyze
+Text: {text}

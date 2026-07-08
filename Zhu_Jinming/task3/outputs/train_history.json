@@ -1,0 +1,82 @@
+[
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000049103954,
+    "correctness_anchor": 0.752851711026616,
+    "official_score": 0.9258555147811035,
+    "epoch": 1,
+    "train_loss": 1.0286670799374276
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000032484155,
+    "correctness_anchor": 0.7642585551330798,
+    "official_score": 0.9292775675144486,
+    "epoch": 2,
+    "train_loss": 0.9053437699899649
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000057413851,
+    "correctness_anchor": 0.7642585551330798,
+    "official_score": 0.9292775682623394,
+    "epoch": 3,
+    "train_loss": 0.7734587343833635
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.00000000415495,
+    "correctness_anchor": 0.7832699619771863,
+    "official_score": 0.9349809898396408,
+    "epoch": 4,
+    "train_loss": 0.6914722651929197
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000018886135,
+    "correctness_anchor": 0.8022813688212928,
+    "official_score": 0.9406844112129719,
+    "epoch": 5,
+    "train_loss": 0.6253301980702773
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000021152473,
+    "correctness_anchor": 0.779467680608365,
+    "official_score": 0.9338403048170836,
+    "epoch": 6,
+    "train_loss": 0.5473977893476596
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.000000005439207,
+    "correctness_anchor": 0.7984790874524715,
+    "official_score": 0.9395437278675036,
+    "epoch": 7,
+    "train_loss": 0.5171321133327911
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000064968309,
+    "correctness_anchor": 0.8060836501901141,
+    "official_score": 0.9418250970060835,
+    "epoch": 8,
+    "train_loss": 0.4879896711853459
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.000000003626138,
+    "correctness_anchor": 0.8174904942965779,
+    "official_score": 0.9452471493768149,
+    "epoch": 9,
+    "train_loss": 0.4603016128396744
+  },
+  {
+    "label_consistency": 1.0,
+    "emos_cross": 1.0000000015864356,
+    "correctness_anchor": 0.8136882129277566,
+    "official_score": 0.9441064643542576,
+    "epoch": 10,
+    "train_loss": 0.4460402685396202
+  }
+]

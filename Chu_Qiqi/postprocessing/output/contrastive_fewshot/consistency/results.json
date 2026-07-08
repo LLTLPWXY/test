@@ -1,0 +1,160 @@
+{
+  "timestamp": "2026-07-06T15:46:17.177556",
+  "mode": "dev",
+  "model": "deepseek-v4-pro",
+  "source": "contrastive_fewshot",
+  "scheme": "consistency",
+  "tasks": {
+    "task1_zh": {
+      "macro_f1": 0.5486,
+      "accuracy": 0.6,
+      "emos": 0.8021,
+      "vss": 0.9114,
+      "lmr": 0.6,
+      "edr": 0.8949,
+      "score": 0.6349,
+      "mae_point": 0.289,
+      "pearson_point": 0.5773,
+      "difficulty": {
+        "easy": {
+          "n": 5,
+          "macro_f1": 0.6667,
+          "accuracy": 1.0,
+          "emos": 0.8357
+        },
+        "medium": {
+          "n": 9,
+          "macro_f1": 0.4231,
+          "accuracy": 0.6667,
+          "emos": 0.8744
+        },
+        "hard": {
+          "n": 16,
+          "macro_f1": 0.2029,
+          "accuracy": 0.4375,
+          "emos": 0.7509
+        }
+      }
+    },
+    "task1_en": {
+      "macro_f1": 0.7107,
+      "accuracy": 0.7667,
+      "emos": 0.8092,
+      "vss": 0.9246,
+      "lmr": 0.6,
+      "edr": 0.9029,
+      "score": 0.7515,
+      "mae_point": 0.1683,
+      "pearson_point": 0.793,
+      "difficulty": {
+        "easy": {
+          "n": 3,
+          "macro_f1": 0.6667,
+          "accuracy": 1.0,
+          "emos": 0.7503
+        },
+        "medium": {
+          "n": 13,
+          "macro_f1": 0.5909,
+          "accuracy": 0.6154,
+          "emos": 0.6852
+        },
+        "hard": {
+          "n": 14,
+          "macro_f1": 0.3077,
+          "accuracy": 0.8571,
+          "emos": 0.9369
+        }
+      }
+    },
+    "task2_zh2en": {
+      "macro_f1": 0.6722,
+      "accuracy": 0.7,
+      "emos": 0.8375,
+      "vss": 0.9321,
+      "lmr": 0.6667,
+      "edr": 0.9138,
+      "score": 0.7274,
+      "mae_point": 0.2217,
+      "pearson_point": 0.6343,
+      "difficulty": {
+        "easy": {
+          "n": 3,
+          "macro_f1": 0.6667,
+          "accuracy": 1.0,
+          "emos": 0.8704
+        },
+        "medium": {
+          "n": 13,
+          "macro_f1": 0.6111,
+          "accuracy": 0.6154,
+          "emos": 0.7488
+        },
+        "hard": {
+          "n": 14,
+          "macro_f1": 0.2778,
+          "accuracy": 0.7143,
+          "emos": 0.9129
+        }
+      }
+    },
+    "task2_en2zh": {
+      "macro_f1": 0.525,
+      "accuracy": 0.6333,
+      "emos": 0.8095,
+      "vss": 0.9228,
+      "lmr": 0.6,
+      "edr": 0.9057,
+      "score": 0.632,
+      "mae_point": 0.2657,
+      "pearson_point": 0.5265,
+      "difficulty": {
+        "easy": {
+          "n": 5,
+          "macro_f1": 0.4889,
+          "accuracy": 0.6,
+          "emos": 0.6973
+        },
+        "medium": {
+          "n": 9,
+          "macro_f1": 0.5,
+          "accuracy": 0.7778,
+          "emos": 0.8569
+        },
+        "hard": {
+          "n": 16,
+          "macro_f1": 0.24,
+          "accuracy": 0.5625,
+          "emos": 0.8179
+        }
+      }
+    },
+    "task3": {
+      "label_consistency": 0.9333,
+      "emos_cross": 0.9053,
+      "emos_cross_vss": 0.9895,
+      "emos_cross_lmr": 0.7333,
+      "emos_cross_edr": 0.9932,
+      "correctness_anchor": 0.8,
+      "score": 0.8849,
+      "zh_macro_f1": 0.531,
+      "en_macro_f1": 0.7667,
+      "zh_accuracy": 0.6667,
+      "en_accuracy": 0.8
+    }
+  },
+  "transfer_gap": {
+    "zh_origin_to_en2zh": {
+      "task1_macro_f1": 0.5486,
+      "task2_macro_f1": 0.525,
+      "transfer_gap_mf1": 0.0236,
+      "transfer_gap_score": 0.0029
+    },
+    "en_origin_to_zh2en": {
+      "task1_macro_f1": 0.7107,
+      "task2_macro_f1": 0.6722,
+      "transfer_gap_mf1": 0.0385,
+      "transfer_gap_score": 0.0241
+    }
+  }
+}

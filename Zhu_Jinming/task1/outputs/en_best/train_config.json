@@ -1,0 +1,28 @@
+{
+  "lang": "en",
+  "model_name": "microsoft/mdeberta-v3-base",
+  "model_path": "/root/-BCCL-CSA-2026--main/models",
+  "max_length": 320,
+  "pooling": "mixed",
+  "sentiment_bias": [
+    -0.09999999999999998,
+    -0.6,
+    5.551115123125783e-17
+  ],
+  "best_score": 0.7192049396171004,
+  "metrics": {
+    "accuracy": 0.7452471482889734,
+    "macro_f1": 0.691231280491837,
+    "emos": 0.7484662323779576,
+    "f1_emo_6": 0.277317192980936,
+    "f1_emo_7": 0.34495640288032847,
+    "mae_point": 0.1927306354045868,
+    "official_score": 0.7192049396171004,
+    "subscore1": 0.464489175104151,
+    "loss": 2.0261025218402637,
+    "epoch": 7,
+    "train_loss": 0.9158586553666411,
+    "tuned_official_score": 0.7192049396171004,
+    "tuned_macro_f1": 0.691231280491837
+  }
+}

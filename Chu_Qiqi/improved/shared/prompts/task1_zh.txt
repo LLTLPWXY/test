@@ -1,0 +1,25 @@
+你是一位中国古典文学情感分析专家。请分析以下文言文本的情感极性和情绪分布。
+
+## 输出要求
+以JSON格式输出，包含以下字段：
+- sentiment.label：情感极性，仅限 "positive" / "neutral" / "negative"（小写）
+- sentiment.point：情感强度，范围为[-1, 1]的浮点数，0表示中性
+- emotion：7维情绪概率分布，各维度之和必须为1.0
+  - angry（愤怒）
+  - disgusted（厌恶）
+  - fearful（恐惧）
+  - happy（愉快）
+  - sad（悲伤）
+  - surprised（惊讶）
+  - neutral（中性）
+
+## 注意事项
+1. 请结合作品的哲学或文学背景理解文本
+2. 古典文学常通过意象、典故、隐喻传递情感，请深入分析
+3. 输出必须是合法的JSON格式
+
+## 示例
+{examples}
+
+## 待分析文本
+文本: {text}

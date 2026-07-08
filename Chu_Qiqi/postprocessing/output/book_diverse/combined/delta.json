@@ -1,0 +1,44 @@
+{
+  "task1_zh": {
+    "n_total": 263,
+    "n_changed": 16,
+    "n_fixed": 12,
+    "n_broken": 4,
+    "net_gain": 8
+  },
+  "task1_en": {
+    "n_total": 263,
+    "n_changed": 13,
+    "n_fixed": 7,
+    "n_broken": 6,
+    "net_gain": 1
+  },
+  "task2_zh2en": {
+    "n_total": 263,
+    "n_changed": 25,
+    "n_fixed": 15,
+    "n_broken": 9,
+    "net_gain": 6
+  },
+  "task2_en2zh": {
+    "n_total": 263,
+    "n_changed": 10,
+    "n_fixed": 7,
+    "n_broken": 3,
+    "net_gain": 4
+  },
+  "task3_zh": {
+    "n_total": 263,
+    "n_changed": 26,
+    "n_fixed": 18,
+    "n_broken": 6,
+    "net_gain": 12
+  },
+  "task3_en": {
+    "n_total": 263,
+    "n_changed": 8,
+    "n_fixed": 5,
+    "n_broken": 3,
+    "net_gain": 2
+  }
+}

@@ -1,0 +1,815 @@
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 88s pred= neutral gt= neutral OK book=caigentan tok=13294/2004
+  [2/263] 92s pred=positive gt=positive OK book=caigentan tok=14718/1506
+  [3/263] 61s pred= neutral gt= neutral OK book=caigentan tok=13138/966
+  [4/263] 85s pred=negative gt= neutral ERR book=caigentan tok=13263/1473
+  [5/263] 98s pred=negative gt= neutral ERR book=caigentan tok=14264/1470
+  [6/263] 75s pred=negative gt=negative OK book=caigentan tok=13605/1589
+  [7/263] 60s pred=positive gt= neutral ERR book=caigentan tok=13607/958
+  [8/263] 69s pred= neutral gt= neutral OK book=caigentan tok=13700/1444
+  [9/263] 71s pred= neutral gt= neutral OK book=caigentan tok=13775/1588
+  [10/263] 65s pred= neutral gt= neutral OK book=caigentan tok=12812/1587
+  [11/263] 87s pred= neutral gt= neutral OK book=caigentan tok=13302/1569
+  [12/263] 67s pred= neutral gt= neutral OK book=caigentan tok=12867/889
+  [13/263] 67s pred= neutral gt= neutral OK book=caigentan tok=13814/1846
+  [14/263] 76s pred= neutral gt=positive ERR book=caigentan tok=14132/1741
+  [15/263] 66s pred= neutral gt=positive ERR book=caigentan tok=12840/1001
+  [16/263] 63s pred= neutral gt= neutral OK book=caigentan tok=13559/1575
+  [17/263] 78s pred=positive gt= neutral ERR book=caigentan tok=12963/1611
+  [18/263] 58s pred= neutral gt= neutral OK book=caigentan tok=12634/1490
+  [19/263] 114s pred= neutral gt= neutral OK book=caigentan tok=14069/1252
+  [20/263] 69s pred=positive gt=positive OK book=caigentan tok=13330/1252
+  [21/263] 59s pred= neutral gt= neutral OK book=caigentan tok=13282/1241
+  [22/263] 74s pred= neutral gt=negative ERR book=caigentan tok=13705/1439
+  [23/263] 54s pred=negative gt= neutral ERR book=caigentan tok=12392/1023
+  [24/263] 82s pred=positive gt=positive OK book=caigentan tok=14180/1485
+  [25/263] 73s pred=positive gt= neutral ERR book=caigentan tok=13717/1545
+  [26/263] 56s pred= neutral gt= neutral OK book=caigentan tok=12739/1063
+  [27/263] 49s pred=positive gt= neutral ERR book=daxue tok=11602/756
+  [28/263] 66s pred=positive gt=positive OK book=daxue tok=12388/1555
+  [29/263] 45s pred= neutral gt= neutral OK book=daxue tok=11337/1094
+  [30/263] 52s pred= neutral gt= neutral OK book=daxue tok=11863/1612
+  [31/263] 59s pred=positive gt= neutral ERR book=daxue tok=12155/1106
+  [32/263] 62s pred=positive gt= neutral ERR book=daxue tok=12365/1072
+  [33/263] 65s pred= neutral gt= neutral OK book=daxue tok=11940/1665
+  [34/263] 64s pred= neutral gt= neutral OK book=daxue tok=12492/1184
+  [35/263] 72s pred=positive gt=positive OK book=daxue tok=12426/1371
+  [36/263] 58s pred=negative gt=negative OK book=daxue tok=12168/1277
+  [37/263] 53s pred= neutral gt= neutral OK book=hongloumen tok=12522/933
+  [38/263] 52s pred=negative gt= neutral ERR book=hongloumen tok=12845/1085
+  [39/263] 70s pred=negative gt=negative OK book=hongloumen tok=13041/1283
+  [40/263] 56s pred=negative gt=negative OK book=hongloumen tok=13384/936
+  [41/263] 52s pred=negative gt= neutral ERR book=hongloumen tok=12053/978
+  [42/263] 76s pred=negative gt= neutral ERR book=hongloumen tok=12618/930
+  [43/263] 54s pred=negative gt= neutral ERR book=hongloumen tok=12421/801
+  [44/263] 61s pred= neutral gt= neutral OK book=hongloumen tok=12768/907
+  [45/263] 70s pred=negative gt=negative OK book=hongloumen tok=14556/1407
+  [46/263] 53s pred=negative gt=negative OK book=hongloumen tok=12785/455
+  [47/263] 62s pred=negative gt= neutral ERR book=hongloumen tok=12332/1006
+  [48/263] 70s pred=negative gt= neutral ERR book=hongloumen tok=14173/1338
+  [49/263] 79s pred=positive gt= neutral ERR book=hongloumen tok=14216/1570
+  [50/263] 47s pred= neutral gt= neutral OK book=hongloumen tok=12043/610
+  [51/263] 57s pred= neutral gt= neutral OK book=hongloumen tok=12972/1054
+  [52/263] 63s pred= neutral gt=positive ERR book=hongloumen tok=13246/1006
+  [53/263] 81s pred= neutral gt= neutral OK book=hongloumen tok=13588/1698
+  [54/263] 51s pred=negative gt= neutral ERR book=hongloumen tok=13665/799
+  [55/263] 54s pred= neutral gt= neutral OK book=hongloumen tok=12281/818
+  [56/263] 101s pred=negative gt=positive ERR book=hongloumen tok=15571/1594
+  [57/263] 38s pred=negative gt=negative OK book=hongloumen tok=12334/861
+  [58/263] 60s pred= neutral gt=positive ERR book=hongloumen tok=12735/1281
+  [59/263] 109s pred=negative gt= neutral ERR book=hongloumen tok=13607/1326
+  [60/263] 67s pred= neutral gt= neutral OK book=hongloumen tok=12945/1113
+  [61/263] 88s pred= neutral gt= neutral OK book=hongloumen tok=14393/1273
+  [62/263] 62s pred= neutral gt= neutral OK book=laozi tok=12338/1320
+  [63/263] 71s pred= neutral gt= neutral OK book=laozi tok=12589/941
+  [64/263] 51s pred= neutral gt=positive ERR book=laozi tok=12613/986
+  [65/263] 58s pred= neutral gt= neutral OK book=laozi tok=12746/1108
+  [66/263] 59s pred= neutral gt= neutral OK book=laozi tok=11935/837
+  [67/263] 79s pred= neutral gt= neutral OK book=laozi tok=13023/1590
+  [68/263] 60s pred= neutral gt= neutral OK book=laozi tok=12023/1596
+  [69/263] 65s pred=negative gt= neutral ERR book=laozi tok=11953/1057
+  [70/263] 78s pred= neutral gt= neutral OK book=laozi tok=12182/1348
+  [71/263] 68s pred= neutral gt= neutral OK book=laozi tok=11884/457
+  [72/263] 90s pred=positive gt=positive OK book=laozi tok=12639/1074
+  [73/263] 83s pred= neutral gt= neutral OK book=laozi tok=12402/956
+  [74/263] 94s pred=positive gt= neutral ERR book=laozi tok=12799/1531
+  [75/263] 90s pred= neutral gt= neutral OK book=laozi tok=13018/1288
+  [76/263] 75s pred=negative gt=negative OK book=laozi tok=12340/1181
+  [77/263] 76s pred=positive gt=positive OK book=laozi tok=11900/944
+  [78/263] 83s pred=positive gt= neutral ERR book=laozi tok=11864/1683
+  [79/263] 48s pred= neutral gt= neutral OK book=laozi tok=11768/939
+  [80/263] 55s pred=positive gt= neutral ERR book=laozi tok=12819/1432
+  [81/263] 83s pred=negative gt=negative OK book=laozi tok=12706/2032
+  [82/263] 72s pred=positive gt= neutral ERR book=laozi tok=13730/1269
+  [83/263] 48s pred= neutral gt= neutral OK book=laozi tok=11616/678
+  [84/263] 107s pred= neutral gt= neutral OK book=laozi tok=12301/1010
+  [85/263] 69s pred= neutral gt= neutral OK book=laozi tok=12791/1374
+  [86/263] 62s pred=positive gt= neutral ERR book=laozi tok=12836/1089
+  [87/263] 68s pred= neutral gt=negative ERR book=laozi tok=12207/1610
+  [88/263] 66s pred=negative gt= neutral ERR book=lunyu tok=12868/1494
+  [89/263] 70s pred= neutral gt= neutral OK book=lunyu tok=12824/1357
+  [90/263] 54s pred= neutral gt=positive ERR book=lunyu tok=12166/724
+  [91/263] 77s pred= neutral gt= neutral OK book=lunyu tok=12419/1309
+  [92/263] 74s pred=positive gt=positive OK book=lunyu tok=12815/1329
+  [93/263] 84s pred=positive gt= neutral ERR book=lunyu tok=12505/930
+  [94/263] 79s pred= neutral gt= neutral OK book=lunyu tok=11937/665
+  [95/263] 69s pred= neutral gt= neutral OK book=lunyu tok=12182/1338
+  [96/263] 69s pred=positive gt=positive OK book=lunyu tok=12774/1440
+  [97/263] 84s pred=positive gt= neutral ERR book=lunyu tok=13106/1241
+  [98/263] 44s pred= neutral gt= neutral OK book=lunyu tok=11658/468
+  [99/263] 77s pred=positive gt= neutral ERR book=lunyu tok=12662/1312
+  [100/263] 75s pred=positive gt= neutral ERR book=lunyu tok=12563/1353
+  [101/263] 62s pred=negative gt= neutral ERR book=lunyu tok=12323/803
+  [102/263] 75s pred=positive gt= neutral ERR book=lunyu tok=12224/1164
+  [103/263] 97s pred=positive gt=negative ERR book=lunyu tok=14491/2341
+  [104/263] 87s pred=negative gt= neutral ERR book=lunyu tok=13814/1888
+  [105/263] 69s pred=positive gt=positive OK book=lunyu tok=12555/762
+  [106/263] 56s pred=positive gt= neutral ERR book=lunyu tok=12024/928
+  [107/263] 85s pred=positive gt= neutral ERR book=lunyu tok=12405/1132
+  [108/263] 51s pred=positive gt= neutral ERR book=lunyu tok=12160/802
+  [109/263] 82s pred= neutral gt=negative ERR book=lunyu tok=12442/1167
+  [110/263] 54s pred= neutral gt= neutral OK book=lunyu tok=12684/1557
+  [111/263] 57s pred=positive gt= neutral ERR book=lunyu tok=11959/1100
+  [112/263] 54s pred=positive gt= neutral ERR book=lunyu tok=11846/697
+  [113/263] 48s pred=negative gt=negative OK book=sanguo tok=12324/736
+  [114/263] 46s pred= neutral gt= neutral OK book=sanguo tok=12575/785
+  [115/263] 75s pred=negative gt= neutral ERR book=sanguo tok=12997/1456
+  [116/263] 67s pred=negative gt=negative OK book=sanguo tok=13000/973
+  [117/263] 60s pred=positive gt=positive OK book=sanguo tok=13007/934
+  [118/263] 62s pred=positive gt=positive OK book=sanguo tok=11745/766
+  [119/263] 72s pred= neutral gt= neutral OK book=sanguo tok=12985/1002
+  [120/263] 75s pred=positive gt= neutral ERR book=sanguo tok=13067/1294
+  [121/263] 79s pred=negative gt= neutral ERR book=sanguo tok=12711/756
+  [122/263] 76s pred=positive gt= neutral ERR book=sanguo tok=12432/934
+  [123/263] 84s pred=positive gt= neutral ERR book=sanguo tok=12363/1778
+  [124/263] 46s pred=negative gt=negative OK book=sanguo tok=12206/525
+  [125/263] 57s pred=negative gt= neutral ERR book=sanguo tok=12271/1094
+  [126/263] 59s pred= neutral gt=positive ERR book=sanguo tok=12379/771
+  [127/263] 53s pred=positive gt= neutral ERR book=sanguo tok=12527/808
+  [128/263] 46s pred= neutral gt= neutral OK book=sanguo tok=11810/732
+  [129/263] 61s pred=positive gt=positive OK book=sanguo tok=12913/972
+  [130/263] 39s pred= neutral gt= neutral OK book=sanguo tok=12623/864
+  [131/263] 57s pred=negative gt=negative OK book=sanguo tok=13115/1117
+  [132/263] 79s pred=positive gt= neutral ERR book=sanguo tok=13190/972
+  [133/263] 100s pred=negative gt=negative OK book=sanguo tok=12459/806
+  [134/263] 59s pred=negative gt= neutral ERR book=sanguo tok=13286/1169
+  [135/263] 56s pred=negative gt=negative OK book=sanguo tok=13514/826
+  [136/263] 75s pred=positive gt=negative ERR book=sanguo tok=13779/1554
+  [137/263] 50s pred=negative gt=negative OK book=sanguo tok=12359/1271
+  [138/263] 44s pred= neutral gt= neutral OK book=shuihu tok=12048/753
+  [139/263] 47s pred=negative gt=negative OK book=shuihu tok=10953/858
+  [140/263] 41s pred= neutral gt= neutral OK book=shuihu tok=12625/660
+  [141/263] 73s pred= neutral gt= neutral OK book=shuihu tok=14329/1559
+  [142/263] 52s pred= neutral gt= neutral OK book=shuihu tok=11684/907
+  [143/263] 75s pred=negative gt= neutral ERR book=shuihu tok=11791/1116
+  [144/263] 69s pred=negative gt=negative OK book=shuihu tok=12463/1333
+  [145/263] 55s pred=negative gt= neutral ERR book=shuihu tok=12241/891
+  [146/263] 86s pred=negative gt= neutral ERR book=shuihu tok=12995/1235
+  [147/263] 98s pred= neutral gt= neutral OK book=shuihu tok=12632/1550
+  [148/263] 68s pred=negative gt= neutral ERR book=shuihu tok=11947/913
+  [149/263] 58s pred= neutral gt= neutral OK book=shuihu tok=11908/1033
+  [150/263] 49s pred=negative gt= neutral ERR book=shuihu tok=11395/876
+  [151/263] 53s pred=negative gt=positive ERR book=shuihu tok=12613/1161
+  [152/263] 68s pred=negative gt=positive ERR book=shuihu tok=12411/1720
+  [153/263] 52s pred=negative gt= neutral ERR book=shuihu tok=12140/1059
+  [154/263] 56s pred=negative gt=positive ERR book=shuihu tok=12368/866
+  [155/263] 69s pred= neutral gt= neutral OK book=shuihu tok=13497/1162
+  [156/263] 56s pred=negative gt=negative OK book=shuihu tok=12016/683
+  [157/263] 43s pred=negative gt=negative OK book=shuihu tok=11599/580
+  [158/263] 60s pred=negative gt= neutral ERR book=shuihu tok=11632/1362
+  [159/263] 37s pred= neutral gt= neutral OK book=shuihu tok=11262/794
+  [160/263] 62s pred=negative gt=negative OK book=shuihu tok=12270/836
+  [161/263] 62s pred= neutral gt=positive ERR book=shuihu tok=12393/954
+  [162/263] 66s pred= neutral gt= neutral OK book=shuihu tok=13521/1393
+  [163/263] 45s pred= neutral gt= neutral OK book=wangyangmi tok=12328/1108
+  [164/263] 66s pred=positive gt= neutral ERR book=wangyangmi tok=12550/1357
+  [165/263] 56s pred= neutral gt= neutral OK book=wangyangmi tok=12946/1361
+  [166/263] 64s pred=negative gt=negative OK book=wangyangmi tok=12695/1485
+  [167/263] 83s pred=positive gt= neutral ERR book=wangyangmi tok=12536/886
+  [168/263] 45s pred=positive gt=positive OK book=wangyangmi tok=11849/588
+  [169/263] 71s pred=positive gt= neutral ERR book=wangyangmi tok=12746/1458
+  [170/263] 56s pred=positive gt= neutral ERR book=wangyangmi tok=12469/1225
+  [171/263] 68s pred=negative gt= neutral ERR book=wangyangmi tok=12940/1235
+  [172/263] 55s pred=positive gt= neutral ERR book=wangyangmi tok=13208/959
+  [173/263] 54s pred= neutral gt=negative ERR book=wangyangmi tok=12055/783
+  [174/263] 73s pred=negative gt=negative OK book=wangyangmi tok=13591/1472
+  [175/263] 49s pred=positive gt= neutral ERR book=wangyangmi tok=12203/653
+  [176/263] 68s pred= neutral gt= neutral OK book=wangyangmi tok=12195/1304
+  [177/263] 46s pred= neutral gt= neutral OK book=wangyangmi tok=11954/792
+  [178/263] 71s pred= neutral gt= neutral OK book=wangyangmi tok=12363/1397
+  [179/263] 58s pred= neutral gt= neutral OK book=wangyangmi tok=12806/842
+  [180/263] 72s pred=negative gt= neutral ERR book=wangyangmi tok=13191/1069
+  [181/263] 59s pred= neutral gt= neutral OK book=wangyangmi tok=12628/1109
+  [182/263] 75s pred= neutral gt= neutral OK book=wangyangmi tok=12889/1486
+  [183/263] 54s pred=positive gt=positive OK book=wangyangmi tok=13032/1294
+  [184/263] 66s pred=positive gt= neutral ERR book=wangyangmi tok=12015/1364
+  [185/263] 76s pred=negative gt=positive ERR book=wangyangmi tok=15122/2052
+  [186/263] 58s pred=positive gt= neutral ERR book=wangyangmi tok=12762/1366
+  [187/263] 58s pred= neutral gt= neutral OK book=wangyangmi tok=12171/1254
+  [188/263] 56s pred= neutral gt= neutral OK book=wangyangmi tok=12864/896
+  [189/263] 48s pred= neutral gt= neutral OK book=xixiangji tok=11629/1277
+  [190/263] 47s pred= neutral gt= neutral OK book=xixiangji tok=10859/724
+  [191/263] 69s pred=negative gt=negative OK book=xixiangji tok=12611/1120
+  [192/263] 70s pred=negative gt= neutral ERR book=xixiangji tok=12849/1982
+  [193/263] 49s pred=positive gt= neutral ERR book=xixiangji tok=11662/860
+  [194/263] 43s pred=positive gt= neutral ERR book=xixiangji tok=11593/645
+  [195/263] 55s pred=positive gt= neutral ERR book=xixiangji tok=11080/950
+  [196/263] 37s pred= neutral gt= neutral OK book=xixiangji tok=10865/862
+  [197/263] 60s pred=positive gt=positive OK book=xixiangji tok=12482/1153
+  [198/263] 59s pred=negative gt=negative OK book=xixiangji tok=11984/1452
+  [199/263] 63s pred=positive gt=negative ERR book=xixiangji tok=12247/1343
+  [200/263] 40s pred= neutral gt= neutral OK book=xixiangji tok=10939/676
+  [201/263] 36s pred=positive gt=positive OK book=xixiangji tok=10996/852
+  [202/263] 64s pred=positive gt= neutral ERR book=xixiangji tok=12511/1403
+  [203/263] 42s pred=positive gt= neutral ERR book=xixiangji tok=11521/910
+  [204/263] 46s pred=negative gt=negative OK book=xixiangji tok=12032/700
+  [205/263] 62s pred= neutral gt= neutral OK book=xixiangji tok=11797/1190
+  [206/263] 51s pred=negative gt= neutral ERR book=xixiangji tok=11237/1145
+  [207/263] 37s pred= neutral gt= neutral OK book=xixiangji tok=11395/980
+  [208/263] 46s pred=positive gt= neutral ERR book=xixiangji tok=12018/686
+  [209/263] 38s pred=negative gt= neutral ERR book=xixiangji tok=11249/733
+  [210/263] 61s pred=positive gt=positive OK book=xixiangji tok=12502/1459
+  [211/263] 40s pred=positive gt= neutral ERR book=xixiangji tok=11961/668
+  [212/263] 43s pred=positive gt= neutral ERR book=xixiangji tok=11818/933
+  [213/263] 34s pred=positive gt=positive OK book=xixiangji tok=10800/619
+  [214/263] 59s pred= neutral gt= neutral OK book=xiyouji tok=12428/1158
+  [215/263] 67s pred= neutral gt= neutral OK book=xiyouji tok=12568/1421
+  [216/263] 76s pred= neutral gt= neutral OK book=xiyouji tok=14176/1401
+  [217/263] 33s pred= neutral gt= neutral OK book=xiyouji tok=11686/525
+  [218/263] 49s pred=positive gt=positive OK book=xiyouji tok=12377/892
+  [219/263] 52s pred=positive gt=positive OK book=xiyouji tok=12578/1102
+  [220/263] 80s pred=positive gt= neutral ERR book=xiyouji tok=11887/879
+  [221/263] 76s pred=positive gt= neutral ERR book=xiyouji tok=12381/981
+  [222/263] 63s pred=negative gt=negative OK book=xiyouji tok=12283/1373
+  [223/263] 58s pred=positive gt= neutral ERR book=xiyouji tok=12125/776
+  [224/263] 48s pred=positive gt=positive OK book=xiyouji tok=12073/1004
+  [225/263] 58s pred=positive gt=positive OK book=xiyouji tok=12690/1148
+  [226/263] 59s pred=positive gt= neutral ERR book=xiyouji tok=12810/871
+  [227/263] 61s pred=positive gt= neutral ERR book=xiyouji tok=13562/991
+  [228/263] 66s pred=positive gt= neutral ERR book=xiyouji tok=13302/928
+  [229/263] 48s pred=positive gt=positive OK book=xiyouji tok=12744/698
+  [230/263] 50s pred=positive gt= neutral ERR book=xiyouji tok=11947/866
+  [231/263] 46s pred=positive gt=positive OK book=xiyouji tok=12428/687
+  [232/263] 42s pred=negative gt=negative OK book=xiyouji tok=11939/781
+  [233/263] 52s pred=positive gt= neutral ERR book=xiyouji tok=12425/556
+  [234/263] 58s pred= neutral gt= neutral OK book=xiyouji tok=12359/750
+  [235/263] 65s pred=positive gt= neutral ERR book=xiyouji tok=12180/1592
+  [236/263] 67s pred= neutral gt= neutral OK book=xiyouji tok=12518/1333
+  [237/263] 69s pred=positive gt= neutral ERR book=xiyouji tok=13104/1151
+  [238/263] 76s pred= neutral gt= neutral OK book=xiyouji tok=12583/778
+  [239/263] 64s pred= neutral gt= neutral OK book=yijing tok=11803/1272
+  [240/263] 106s pred=positive gt= neutral ERR book=yijing tok=13979/2020
+  [241/263] 90s pred=negative gt=negative OK book=yijing tok=13067/1085
+  [242/263] 65s pred=negative gt= neutral ERR book=yijing tok=12775/966
+  [243/263] 79s pred=positive gt= neutral ERR book=yijing tok=13332/1218
+  [244/263] 88s pred=positive gt= neutral ERR book=yijing tok=13035/1070
+  [245/263] 61s pred=negative gt=negative OK book=yijing tok=11928/944
+  [246/263] 78s pred= neutral gt=positive ERR book=yijing tok=12867/1366
+  [247/263] 117s pred=positive gt= neutral ERR book=yijing tok=13283/1840
+  [248/263] 108s pred=positive gt= neutral ERR book=yijing tok=13504/1735
+  [249/263] 81s pred=positive gt= neutral ERR book=yijing tok=13279/1437
+  [250/263] 95s pred=negative gt=negative OK book=yijing tok=12637/1380
+  [251/263] 106s pred=positive gt=positive OK book=yijing tok=12748/1028
+  [252/263] 106s pred= neutral gt= neutral OK book=yijing tok=13984/1785
+  [253/263] 114s pred= neutral gt=positive ERR book=yijing tok=13031/1351
+  [254/263] 61s pred=positive gt= neutral ERR book=yijing tok=12470/1085
+  [255/263] 95s pred=positive gt= neutral ERR book=yijing tok=13235/1840
+  [256/263] 116s pred=positive gt= neutral ERR book=yijing tok=13190/1870
+  [257/263] 87s pred=negative gt=negative OK book=yijing tok=13428/1406
+  [258/263] 61s pred=positive gt= neutral ERR book=yijing tok=12408/591
+  [259/263] 66s pred=positive gt=positive OK book=yijing tok=11932/1242
+  [260/263] 111s pred=positive gt= neutral ERR book=yijing tok=13744/1891
+  [261/263] 102s pred= neutral gt= neutral OK book=yijing tok=13933/2238
+  [262/263] 78s pred=positive gt= neutral ERR book=yijing tok=12977/1586
+  [263/263] 81s pred=positive gt=negative ERR book=yijing tok=12295/1162
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 133s pred= neutral gt= neutral OK book=caigentan tok=14859/1564
+  [2/263] 105s pred=positive gt=positive OK book=caigentan tok=15246/1326
+  [3/263] 93s pred= neutral gt= neutral OK book=caigentan tok=15509/2430
+  [4/263] 114s pred=negative gt= neutral ERR book=caigentan tok=15564/2266
+  [5/263] 112s pred=negative gt= neutral ERR book=caigentan tok=15648/1810
+  [6/263] 101s pred=negative gt=negative OK book=caigentan tok=16404/2033
+  [7/263] 104s pred=positive gt=positive OK book=caigentan tok=16876/1934
+  [8/263] 100s pred=positive gt= neutral ERR book=caigentan tok=15879/1822
+  [9/263] 95s pred= neutral gt= neutral OK book=caigentan tok=15506/1771
+  [10/263] 82s pred= neutral gt=positive ERR book=caigentan tok=15139/1926
+  [11/263] 127s pred= neutral gt= neutral OK book=caigentan tok=17158/2466
+  [12/263] 81s pred= neutral gt=negative ERR book=caigentan tok=14990/1775
+  [13/263] 101s pred=negative gt=negative OK book=caigentan tok=15774/1508
+  [14/263] 67s pred= neutral gt=positive ERR book=caigentan tok=15135/1284
+  [15/263] 96s pred=positive gt=positive OK book=caigentan tok=15821/2170
+  [16/263] 92s pred= neutral gt= neutral OK book=caigentan tok=14673/1234
+  [17/263] 110s pred= neutral gt= neutral OK book=caigentan tok=15317/1358
+  [18/263] 97s pred= neutral gt=negative ERR book=caigentan tok=13940/1351
+  [19/263] 112s pred= neutral gt= neutral OK book=caigentan tok=17937/2377
+  [20/263] 135s pred= neutral gt= neutral OK book=caigentan tok=17056/2283
+  [21/263] 94s pred= neutral gt= neutral OK book=caigentan tok=14856/1321
+  [22/263] 134s pred=negative gt= neutral ERR book=caigentan tok=16417/2293
+  [23/263] 150s pred= neutral gt= neutral OK book=caigentan tok=16516/2335
+  [24/263] 88s pred=positive gt=positive OK book=caigentan tok=13642/1329
+  [25/263] 91s pred= neutral gt=positive ERR book=caigentan tok=14909/1264
+  [26/263] 110s pred= neutral gt= neutral OK book=caigentan tok=15290/1404
+  [27/263] 111s pred=positive gt= neutral ERR book=daxue tok=13933/1495
+  [28/263] 83s pred=positive gt=positive OK book=daxue tok=13361/1189
+  [29/263] 59s pred= neutral gt= neutral OK book=daxue tok=13030/1096
+  [30/263] 70s pred=positive gt= neutral ERR book=daxue tok=13119/839
+  [31/263] 112s pred=positive gt=positive OK book=daxue tok=14262/1435
+  [32/263] 86s pred= neutral gt= neutral OK book=daxue tok=13377/811
+  [33/263] 76s pred=positive gt= neutral ERR book=daxue tok=13541/1375
+  [34/263] 72s pred= neutral gt=positive ERR book=daxue tok=13451/1569
+  [35/263] 76s pred=positive gt=positive OK book=daxue tok=14333/1481
+  [36/263] 88s pred=negative gt=negative OK book=daxue tok=14081/1576
+  [37/263] 63s pred=positive gt= neutral ERR book=hongloumen tok=13189/1285
+  [38/263] 68s pred=negative gt= neutral ERR book=hongloumen tok=11933/839
+  [39/263] 68s pred=negative gt=negative OK book=hongloumen tok=13082/1077
+  [40/263] 54s pred=negative gt=negative OK book=hongloumen tok=13094/970
+  [41/263] 51s pred=negative gt= neutral ERR book=hongloumen tok=12158/822
+  [42/263] 75s pred= neutral gt= neutral OK book=hongloumen tok=12446/1376
+  [43/263] 95s pred=positive gt=positive OK book=hongloumen tok=13220/1429
+  [44/263] 74s pred= neutral gt= neutral OK book=hongloumen tok=13912/1486
+  [45/263] 110s pred=positive gt=negative ERR book=hongloumen tok=13784/1570
+  [46/263] 58s pred=negative gt=negative OK book=hongloumen tok=12538/1253
+  [47/263] 45s pred=negative gt= neutral ERR book=hongloumen tok=12205/1049
+  [48/263] 61s pred= neutral gt= neutral OK book=hongloumen tok=12528/1421
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 48/263 already done, skipping...
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 48/263 already done, skipping...
+  [49/263] 131s pred=positive gt=positive OK book=hongloumen tok=13757/1588
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 78s pred= neutral gt= neutral OK book=caigentan tok=15527/1512
+  [2/263] 93s pred=positive gt=positive OK book=caigentan tok=15553/1635
+  [3/263] 79s pred= neutral gt= neutral OK book=caigentan tok=15537/1519
+  [4/263] 142s pred= neutral gt= neutral OK book=caigentan tok=15396/1891
+  [5/263] 98s pred= neutral gt= neutral OK book=caigentan tok=16252/1920
+  [6/263] 101s pred=negative gt=negative OK book=caigentan tok=16355/2076
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 55s pred=positive gt= neutral ERR book=caigentan tok=9988/973
+  [2/263] 56s pred=positive gt=positive OK book=caigentan tok=10459/950
+  [3/263] 44s pred= neutral gt= neutral OK book=caigentan tok=9633/938
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 35s pred= neutral gt= neutral OK book=caigentan
+  [2/263] 37s pred=positive gt=positive OK book=caigentan
+  [3/263] 25s pred= neutral gt= neutral OK book=caigentan
+  [4/263] 38s pred= neutral gt= neutral OK book=caigentan
+=== Mon Jul  6 09:39:30 CST 2026: loop start ===
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 4/263 already done, skipping...
+  [5/263] 43s pred=negative gt= neutral ERR book=caigentan
+  [6/263] 28s pred=negative gt=negative OK book=caigentan
+  [7/263] 60s pred=positive gt=positive OK book=caigentan
+  [8/263] 53s pred=positive gt= neutral ERR book=caigentan
+  [9/263] 31s pred= neutral gt= neutral OK book=caigentan
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  [1/263] 52s pred=positive gt= neutral ERR book=caigentan
+  [2/263] 44s pred=positive gt=positive OK book=caigentan
+  [3/263] 39s pred= neutral gt= neutral OK book=caigentan
+  [4/263] 40s pred= neutral gt= neutral OK book=caigentan
+  [5/263] 64s pred= neutral gt= neutral OK book=caigentan
+  [6/263] 21s pred=negative gt=negative OK book=caigentan
+  [7/263] 54s pred=positive gt=positive OK book=caigentan
+  [8/263] 45s pred= neutral gt= neutral OK book=caigentan
+  [9/263] 33s pred= neutral gt= neutral OK book=caigentan
+=== Mon Jul  6 10:41:07 CST 2026: loop start ===
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 9/263 already done, skipping...
+  [10/263] 24s pred= neutral gt=positive ERR book=caigentan
+  [11/263] 47s pred= neutral gt= neutral OK book=caigentan
+  [12/263] 50s pred= neutral gt=negative ERR book=caigentan
+  [13/263] 62s pred=negative gt=negative OK book=caigentan
+  [14/263] 35s pred= neutral gt=positive ERR book=caigentan
+  [15/263] 24s pred= neutral gt=positive ERR book=caigentan
+  [16/263] 39s pred= neutral gt= neutral OK book=caigentan
+  [17/263] 42s pred=positive gt= neutral ERR book=caigentan
+  [18/263] 35s pred= neutral gt=negative ERR book=caigentan
+  [19/263] 58s pred= neutral gt= neutral OK book=caigentan
+  [20/263] 42s pred=positive gt= neutral ERR book=caigentan
+  [21/263] 75s pred= neutral gt= neutral OK book=caigentan
+  [22/263] 75s pred= neutral gt= neutral OK book=caigentan
+  [23/263] 48s pred= neutral gt= neutral OK book=caigentan
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+Traceback (most recent call last):
+  File "/mnt/c/workspace/NLP_prgm/agents/run_pipeline.py", line 903, in <module>
+    main()
+  File "/mnt/c/workspace/NLP_prgm/agents/run_pipeline.py", line 825, in main
+    results.update(run_task1(llm, args.mode, zh_train, zh_test, en_train, en_test,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/workspace/NLP_prgm/agents/run_pipeline.py", line 408, in run_task1
+    zh_preds, zh_m = run_task1_single(llm, "zh", zh_train, zh_test, eval_zh,
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/workspace/NLP_prgm/agents/run_pipeline.py", line 322, in run_task1_single
+    llm_ref[0] = make_llm()
+    ~~~~~~~^^^
+IndexError: list assignment index out of range
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 23/263 already done, skipping...
+  [24/263] 55s pred=positive gt=positive OK book=caigentan
+  [25/263] 31s pred=positive gt=positive OK book=caigentan
+  [26/263] 26s pred= neutral gt= neutral OK book=caigentan
+  [27/263] 30s pred=positive gt= neutral ERR book=daxue
+  [28/263] 43s pred=positive gt=positive OK book=daxue
+  [29/263] 23s pred= neutral gt= neutral OK book=daxue
+  [30/263] 23s pred= neutral gt= neutral OK book=daxue
+  [31/263] 43s pred=positive gt=positive OK book=daxue
+  [32/263] 37s pred= neutral gt= neutral OK book=daxue
+  [33/263] 26s pred= neutral gt= neutral OK book=daxue
+  [34/263] 27s pred= neutral gt=positive ERR book=daxue
+  [35/263] 41s pred=positive gt=positive OK book=daxue
+  [36/263] 35s pred=negative gt=negative OK book=daxue
+  [37/263] 32s pred=positive gt= neutral ERR book=hongloumen
+  [38/263] 19s pred=negative gt= neutral ERR book=hongloumen
+  [39/263] 32s pred=negative gt=negative OK book=hongloumen
+  [40/263] 46s pred=negative gt=negative OK book=hongloumen
+  [41/263] 27s pred=negative gt= neutral ERR book=hongloumen
+  [42/263] 33s pred= neutral gt= neutral OK book=hongloumen
+  [43/263] 21s pred=positive gt=positive OK book=hongloumen
+=== Mon Jul  6 11:19:15 CST 2026: loop start ===
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 43/263 already done, skipping...
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 43/263 already done, skipping...
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 43/263 already done, skipping...
+  [44/263] 28s pred= neutral gt= neutral OK book=hongloumen
+  [45/263] 37s pred=negative gt=negative OK book=hongloumen
+  [46/263] 19s pred=negative gt=negative OK book=hongloumen
+  [47/263] 17s pred= neutral gt= neutral OK book=hongloumen
+  [48/263] 16s pred= neutral gt= neutral OK book=hongloumen
+  [49/263] 18s pred=positive gt=positive OK book=hongloumen
+  [50/263] 10s pred= neutral gt= neutral OK book=hongloumen
+  [51/263] 36s pred= neutral gt= neutral OK book=hongloumen
+  [52/263] 34s pred=positive gt=positive OK book=hongloumen
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 52/263 already done, skipping...
+  [53/263] 34s pred=positive gt= neutral ERR book=hongloumen
+  [54/263] 15s pred=negative gt= neutral ERR book=hongloumen
+  [55/263] 19s pred= neutral gt= neutral OK book=hongloumen
+  [56/263] 30s pred= neutral gt=positive ERR book=hongloumen
+  [57/263] 21s pred=negative gt=negative OK book=hongloumen
+  [58/263] 41s pred= neutral gt= neutral OK book=hongloumen
+  [59/263] 26s pred= neutral gt=positive ERR book=hongloumen
+  [60/263] 27s pred= neutral gt= neutral OK book=hongloumen
+  [61/263] 37s pred= neutral gt= neutral OK book=hongloumen
+  [62/263] 19s pred= neutral gt= neutral OK book=laozi
+  [63/263] 45s pred= neutral gt= neutral OK book=laozi
+  [64/263] 34s pred=positive gt=positive OK book=laozi
+  [65/263] 26s pred= neutral gt= neutral OK book=laozi
+  [66/263] 27s pred= neutral gt= neutral OK book=laozi
+  [67/263] 46s pred= neutral gt= neutral OK book=laozi
+  [68/263] 28s pred= neutral gt= neutral OK book=laozi
+  [69/263] 46s pred=negative gt= neutral ERR book=laozi
+  [70/263] 30s pred=positive gt= neutral ERR book=laozi
+  [71/263] 20s pred= neutral gt= neutral OK book=laozi
+
+============================================================
+Task1 [zh]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 263/263 already done, skipping...
+  Score=0.6168 MF1=0.5269 EMOS=0.8155
+
+============================================================
+Task1 [en]
+  Train: 1562  Test: 263
+============================================================
+  Resuming: 71/263 already done, skipping...
+  [72/263] 30s pred=positive gt=positive OK book=laozi
+  [73/263] 30s pred= neutral gt= neutral OK book=laozi
+  [74/263] 25s pred=positive gt= neutral ERR book=laozi
+  [75/263] 39s pred=positive gt= neutral ERR book=laozi
+  [76/263] 34s pred=negative gt=negative OK book=laozi
+  [77/263] 37s pred=positive gt=positive OK book=laozi
+  [78/263] 28s pred=positive gt= neutral ERR book=laozi
+  [79/263] 18s pred= neutral gt= neutral OK book=laozi
+  [80/263] 34s pred=positive gt=positive OK book=laozi
+  [81/263] 35s pred=negative gt=negative OK book=laozi
+  [82/263] 32s pred= neutral gt= neutral OK book=laozi
+  [83/263] 34s pred=positive gt= neutral ERR book=laozi
+  [84/263] 28s pred= neutral gt= neutral OK book=laozi
+  [85/263] 42s pred= neutral gt= neutral OK book=laozi
+  [86/263] 31s pred=positive gt=positive OK book=laozi
+  [87/263] 36s pred=positive gt=negative ERR book=laozi
+  [88/263] 29s pred=negative gt= neutral ERR book=lunyu
+  [89/263] 23s pred= neutral gt= neutral OK book=lunyu
+  [90/263] 23s pred= neutral gt= neutral OK book=lunyu
+  [91/263] 36s pred= neutral gt= neutral OK book=lunyu
+  [92/263] 34s pred= neutral gt= neutral OK book=lunyu
+  [93/263] 36s pred=positive gt= neutral ERR book=lunyu
+  [94/263] 25s pred= neutral gt= neutral OK book=lunyu
+  [95/263] 30s pred= neutral gt= neutral OK book=lunyu
+  [96/263] 40s pred=positive gt=positive OK book=lunyu
+  [97/263] 36s pred= neutral gt= neutral OK book=lunyu
+  [98/263] 24s pred= neutral gt= neutral OK book=lunyu
+  [99/263] 31s pred= neutral gt= neutral OK book=lunyu
+  [100/263] 24s pred=positive gt= neutral ERR book=lunyu
+  [101/263] 24s pred=negative gt= neutral ERR book=lunyu
+  [102/263] 38s pred=positive gt= neutral ERR book=lunyu
+  [103/263] 27s pred=positive gt=negative ERR book=lunyu
+  [104/263] 29s pred=negative gt= neutral ERR book=lunyu
+  [105/263] 34s pred=positive gt=positive OK book=lunyu
+  [106/263] 29s pred=positive gt= neutral ERR book=lunyu
+  [107/263] 26s pred=positive gt= neutral ERR book=lunyu
+  [108/263] 22s pred=positive gt= neutral ERR book=lunyu
+  [109/263] 27s pred= neutral gt=negative ERR book=lunyu
+  [110/263] 36s pred= neutral gt= neutral OK book=lunyu
+  [111/263] 27s pred=positive gt= neutral ERR book=lunyu
+  [112/263] 15s pred=positive gt= neutral ERR book=lunyu
+  [113/263] 21s pred=negative gt=negative OK book=sanguo
+  [114/263] 20s pred= neutral gt= neutral OK book=sanguo
+  [115/263] 36s pred=negative gt= neutral ERR book=sanguo
+  [116/263] 17s pred=negative gt=negative OK book=sanguo
+  [117/263] 34s pred=positive gt=positive OK book=sanguo
+  [118/263] 17s pred=positive gt=positive OK book=sanguo
+  [119/263] 31s pred= neutral gt= neutral OK book=sanguo
+  [120/263] 41s pred=positive gt= neutral ERR book=sanguo
+  [121/263] 36s pred=negative gt= neutral ERR book=sanguo
+  [122/263] 110s pred= neutral gt= neutral OK book=sanguo
+  [123/263] 15s pred= neutral gt= neutral OK book=sanguo
+  [124/263] 23s pred=negative gt=negative OK book=sanguo
+  [125/263] 27s pred=negative gt= neutral ERR book=sanguo
+  [126/263] 17s pred= neutral gt=positive ERR book=sanguo
+  [127/263] 27s pred= neutral gt= neutral OK book=sanguo
+  [128/263] 19s pred= neutral gt= neutral OK book=sanguo
+  [129/263] 24s pred=negative gt=positive ERR book=sanguo
+  [130/263] 10s pred= neutral gt= neutral OK book=sanguo
+  [131/263] 22s pred=negative gt=negative OK book=sanguo
+  [132/263] 31s pred= neutral gt= neutral OK book=sanguo
+  [133/263] 18s pred=negative gt=negative OK book=sanguo
+  [134/263] 31s pred=negative gt= neutral ERR book=sanguo
+  [135/263] 28s pred=negative gt=negative OK book=sanguo
+  [136/263] 35s pred=negative gt=negative OK book=sanguo
+  [137/263] 13s pred=negative gt=negative OK book=sanguo
+  [138/263] 19s pred= neutral gt= neutral OK book=shuihu
+  [139/263] 12s pred=negative gt=negative OK book=shuihu
+  [140/263] 29s pred= neutral gt= neutral OK book=shuihu
+  [141/263] 38s pred=negative gt= neutral ERR book=shuihu
+  [142/263] 9s pred= neutral gt= neutral OK book=shuihu
+  [143/263] 31s pred= neutral gt= neutral OK book=shuihu
+  [144/263] 21s pred=negative gt=negative OK book=shuihu
+  [145/263] 24s pred=negative gt= neutral ERR book=shuihu
+  [146/263] 22s pred=negative gt= neutral ERR book=shuihu
+  [147/263] 33s pred=negative gt= neutral ERR book=shuihu
+  [148/263] 23s pred=negative gt= neutral ERR book=shuihu
+  [149/263] 15s pred= neutral gt= neutral OK book=shuihu
+  [150/263] 11s pred=negative gt= neutral ERR book=shuihu
+  [151/263] 25s pred= neutral gt=positive ERR book=shuihu
+  [152/263] 8s pred=positive gt=positive OK book=shuihu
+  [153/263] 13s pred=negative gt= neutral ERR book=shuihu
+  [154/263] 10s pred= neutral gt= neutral OK book=shuihu
+  [155/263] 32s pred=negative gt= neutral ERR book=shuihu
+  [156/263] 20s pred=negative gt=negative OK book=shuihu
+  [157/263] 13s pred=negative gt= neutral ERR book=shuihu
+  [158/263] 27s pred= neutral gt= neutral OK book=shuihu
+  [159/263] 10s pred= neutral gt=positive ERR book=shuihu
+  [160/263] 17s pred=negative gt=negative OK book=shuihu
+  [161/263] 23s pred= neutral gt=positive ERR book=shuihu
+  [162/263] 28s pred= neutral gt= neutral OK book=shuihu
+  [163/263] 22s pred= neutral gt= neutral OK book=wangyangmi
+  [164/263] 19s pred=positive gt= neutral ERR book=wangyangmi
+  [165/263] 21s pred= neutral gt= neutral OK book=wangyangmi
+  [166/263] 21s pred=negative gt=negative OK book=wangyangmi
+  [167/263] 38s pred=positive gt=positive OK book=wangyangmi
+  [168/263] 16s pred=positive gt=positive OK book=wangyangmi
+  [169/263] 30s pred=positive gt= neutral ERR book=wangyangmi
+  [170/263] 27s pred=positive gt= neutral ERR book=wangyangmi
+  [171/263] 18s pred=negative gt= neutral ERR book=wangyangmi
+  [172/263] 29s pred=positive gt= neutral ERR book=wangyangmi
+  [173/263] 31s pred=negative gt=negative OK book=wangyangmi
+  [174/263] 38s pred=negative gt=negative OK book=wangyangmi
+  [175/263] 25s pred=positive gt= neutral ERR book=wangyangmi
+  [176/263] 39s pred=positive gt= neutral ERR book=wangyangmi
+  [177/263] 26s pred=positive gt= neutral ERR book=wangyangmi
+  [178/263] 27s pred= neutral gt= neutral OK book=wangyangmi
+  [179/263] 24s pred= neutral gt= neutral OK book=wangyangmi
+  [180/263] 38s pred=negative gt= neutral ERR book=wangyangmi
+  [181/263] 25s pred= neutral gt= neutral OK book=wangyangmi
+  [182/263] 35s pred=positive gt= neutral ERR book=wangyangmi
+  [183/263] 18s pred=positive gt=positive OK book=wangyangmi
+  [184/263] 37s pred=positive gt=positive OK book=wangyangmi
+  [185/263] 41s pred=positive gt=positive OK book=wangyangmi
+  [186/263] 34s pred=positive gt=positive OK book=wangyangmi
+  [187/263] 31s pred=positive gt= neutral ERR book=wangyangmi
+  [188/263] 30s pred= neutral gt= neutral OK book=wangyangmi
+  [189/263] 15s pred= neutral gt= neutral OK book=xixiangji
+  [190/263] 18s pred= neutral gt= neutral OK book=xixiangji
+  [191/263] 26s pred=negative gt=negative OK book=xixiangji
+  [192/263] 29s pred=negative gt=positive ERR book=xixiangji
+  [193/263] 11s pred= neutral gt= neutral OK book=xixiangji
+  [194/263] 24s pred=positive gt=positive OK book=xixiangji
+  [195/263] 13s pred= neutral gt= neutral OK book=xixiangji
+  [196/263] 12s pred=positive gt= neutral ERR book=xixiangji
+  [197/263] 39s pred=negative gt= neutral ERR book=xixiangji
+  [198/263] 14s pred=negative gt=negative OK book=xixiangji
+  [199/263] 19s pred=positive gt=negative ERR book=xixiangji
+  [200/263] 23s pred= neutral gt= neutral OK book=xixiangji
+  [201/263] 13s pred=positive gt=positive OK book=xixiangji
+  [202/263] 19s pred=positive gt=positive OK book=xixiangji
+  [203/263] 20s pred=positive gt=positive OK book=xixiangji
+  [204/263] 27s pred=negative gt=negative OK book=xixiangji
+  [205/263] 14s pred= neutral gt= neutral OK book=xixiangji
+  [206/263] 31s pred=positive gt= neutral ERR book=xixiangji
+  [207/263] 9s pred= neutral gt= neutral OK book=xixiangji
+  [208/263] 57s pred=positive gt=positive OK book=xixiangji
+  [209/263] 35s pred=positive gt=negative ERR book=xixiangji
+  [210/263] 37s pred=positive gt=positive OK book=xixiangji
+  [211/263] 23s pred=positive gt=positive OK book=xixiangji
+  [212/263] 16s pred=positive gt= neutral ERR book=xixiangji
+  [213/263] 15s pred=positive gt=positive OK book=xixiangji
+  [214/263] 25s pred= neutral gt= neutral OK book=xiyouji
+  [215/263] 19s pred= neutral gt= neutral OK book=xiyouji
+  [216/263] 27s pred= neutral gt= neutral OK book=xiyouji
+  [217/263] 23s pred= neutral gt= neutral OK book=xiyouji
+  [218/263] 18s pred=positive gt=positive OK book=xiyouji
+  [219/263] 27s pred=positive gt=positive OK book=xiyouji
+  [220/263] 24s pred=positive gt= neutral ERR book=xiyouji
+  [221/263] 37s pred= neutral gt= neutral OK book=xiyouji
+  [222/263] 45s pred=negative gt=negative OK book=xiyouji
+  [223/263] 33s pred= neutral gt= neutral OK book=xiyouji
+  [224/263] 29s pred=positive gt=positive OK book=xiyouji
+  [225/263] 35s pred= neutral gt=positive ERR book=xiyouji
+  [226/263] 40s pred=negative gt=positive ERR book=xiyouji
+  [227/263] 36s pred= neutral gt= neutral OK book=xiyouji
+  [228/263] 29s pred=positive gt= neutral ERR book=xiyouji
+  [229/263] 26s pred=positive gt=positive OK book=xiyouji
+  [230/263] 18s pred=positive gt= neutral ERR book=xiyouji
+  [231/263] 24s pred=positive gt=positive OK book=xiyouji
+  [232/263] 21s pred=negative gt= neutral ERR book=xiyouji
+  [233/263] 22s pred=positive gt= neutral ERR book=xiyouji
+  [234/263] 21s pred= neutral gt= neutral OK book=xiyouji
+  [235/263] 37s pred=positive gt= neutral ERR book=xiyouji
+  [236/263] 29s pred= neutral gt= neutral OK book=xiyouji
+  [237/263] 30s pred= neutral gt= neutral OK book=xiyouji
+  [238/263] 27s pred= neutral gt= neutral OK book=xiyouji
+  [239/263] 26s pred= neutral gt= neutral OK book=yijing
+  [240/263] 39s pred=positive gt= neutral ERR book=yijing
+  [241/263] 30s pred= neutral gt= neutral OK book=yijing
+  [242/263] 36s pred=negative gt=negative OK book=yijing
+  [243/263] 31s pred=positive gt=positive OK book=yijing
+  [244/263] 34s pred= neutral gt=positive ERR book=yijing
+  [245/263] 29s pred=negative gt=negative OK book=yijing
+  [246/263] 29s pred=positive gt=positive OK book=yijing
+  [247/263] 24s pred=positive gt=positive OK book=yijing
+  [248/263] 39s pred=positive gt= neutral ERR book=yijing
+  [249/263] 27s pred=positive gt=positive OK book=yijing
+  [250/263] 26s pred= neutral gt=negative ERR book=yijing
+  [251/263] 45s pred=positive gt=positive OK book=yijing
+  [252/263] 32s pred= neutral gt= neutral OK book=yijing
+  [253/263] 49s pred= neutral gt=positive ERR book=yijing
+  [254/263] 36s pred= neutral gt=positive ERR book=yijing
+  [255/263] 35s pred=positive gt=positive OK book=yijing
+  [256/263] 40s pred=positive gt=positive OK book=yijing
+  [257/263] 29s pred=negative gt=negative OK book=yijing
+  [258/263] 21s pred=positive gt=positive OK book=yijing
+  [259/263] 25s pred=positive gt=positive OK book=yijing
+  [260/263] 24s pred= neutral gt= neutral OK book=yijing
+  [261/263] 27s pred= neutral gt= neutral OK book=yijing
+  [262/263] 32s pred=positive gt=positive OK book=yijing
+  [263/263] 29s pred=positive gt=negative ERR book=yijing
+  Score=0.7074 MF1=0.651 EMOS=0.8321
+
+============================================================
+Results:
+  task1_zh: Score=0.6168
+  task1_en: Score=0.7074
+
+Total tokens: in=0 out=0
+Est. cost: $0.0
+
+Output: /mnt/c/workspace/NLP_prgm/agents/output

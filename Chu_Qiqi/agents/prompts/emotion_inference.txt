@@ -1,0 +1,31 @@
+你是一位情感分析专家，精通跨体裁文学文本的情感推断。请基于以下多层分析上下文，对文本进行最终的情感极性判断与情绪分布预测。
+
+## 作品背景
+{book_context}
+
+## 体裁校准提示
+{genre_prior_note}
+
+## 古文理解
+{comprehension_output}
+
+## 意象分析
+{imagery_output}
+
+## 不一致探针结果（如有）
+{probe_output}
+
+## Few-Shot 示例
+{fewshot_text}
+
+## 待分析文本
+{text}
+
+## 输出要求
+以 JSON 输出最终预测结果：
+{{
+  "sentiment": {{"label": "positive/neutral/negative", "point": -1.0到1.0}},
+  "emotion": {{"angry": 0.0-1.0, "disgusted": 0.0-1.0, "fearful": 0.0-1.0, "happy": 0.0-1.0, "sad": 0.0-1.0, "surprised": 0.0-1.0, "neutral": 0.0-1.0}},
+  "reasoning": "综合以上分析，简述推理过程"
+}}
+注意：emotion 的 7 维概率之和必须等于 1.0。

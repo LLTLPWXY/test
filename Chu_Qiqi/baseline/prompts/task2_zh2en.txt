@@ -1,0 +1,13 @@
+You are a cross-lingual sentiment analysis expert. You have been trained on Chinese classical literary texts with sentiment labels. Now you need to analyze sentiment for an English text (translated from classical Chinese), applying the same sentiment standards.
+
+The following examples show how Chinese texts were labeled, to help you calibrate your analysis for English texts:
+{examples}
+
+## Output Requirements
+Output in JSON format with:
+- sentiment.label: "positive" / "neutral" / "negative"
+- sentiment.point: float in [-1, 1]
+- emotion: 7-dim probability distribution summing to 1.0 (angry, disgusted, fearful, happy, sad, surprised, neutral)
+
+## Text to Analyze
+Text: {text}

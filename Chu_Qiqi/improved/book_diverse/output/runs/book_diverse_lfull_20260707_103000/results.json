@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-07-07T14:19:25.622327",
+  "mode": "test",
+  "model": "deepseek-v4-pro",
+  "fs_strategy": "book_diverse",
+  "prompt_set": "default",
+  "num_votes": 1,
+  "limit": 0,
+  "tasks": {
+    "task2_zh2en": {
+      "score": "see leaderboard"
+    },
+    "task2_en2zh": {
+      "score": "see leaderboard"
+    },
+    "task3": {
+      "score": "see leaderboard"
+    }
+  }
+}

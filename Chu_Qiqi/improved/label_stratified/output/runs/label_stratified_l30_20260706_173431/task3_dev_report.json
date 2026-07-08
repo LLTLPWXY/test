@@ -1,0 +1,351 @@
+{
+  "summary": {
+    "label_consistency": 0.9667,
+    "emos_cross": 0.9716,
+    "emos_cross_vss": 0.9928,
+    "emos_cross_lmr": 0.9333,
+    "emos_cross_edr": 0.9888,
+    "correctness_anchor": 0.9,
+    "score": 0.9482,
+    "n_pairs": 30,
+    "n_consistent": 29,
+    "n_anchor_satisfied": 27,
+    "zh_accuracy": 0.7667,
+    "en_accuracy": 0.8
+  },
+  "per_sample": [
+    {
+      "id": 18,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 21,
+      "zh_pred": "positive",
+      "en_pred": "positive",
+      "zh_true": "positive",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 30,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 44,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 50,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 60,
+      "zh_pred": "negative",
+      "en_pred": "negative",
+      "zh_true": "negative",
+      "en_true": "negative",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 63,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": false,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 70,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 89,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 96,
+      "zh_pred": "positive",
+      "en_pred": "positive",
+      "zh_true": "neutral",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 112,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 132,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "negative",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": false,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 134,
+      "zh_pred": "negative",
+      "en_pred": "negative",
+      "zh_true": "neutral",
+      "en_true": "negative",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 141,
+      "zh_pred": "positive",
+      "en_pred": "positive",
+      "zh_true": "positive",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 147,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "positive",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": false,
+      "anchor_satisfied": false
+    },
+    {
+      "id": 159,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 171,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 180,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "negative",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": false,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 183,
+      "zh_pred": "negative",
+      "en_pred": "negative",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": false,
+      "anchor_satisfied": false
+    },
+    {
+      "id": 195,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "positive",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 201,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 207,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "negative",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": false,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 214,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 219,
+      "zh_pred": "positive",
+      "en_pred": "positive",
+      "zh_true": "positive",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 230,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "positive",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": false,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 238,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 276,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 283,
+      "zh_pred": "neutral",
+      "en_pred": "positive",
+      "zh_true": "positive",
+      "en_true": "positive",
+      "consistent": false,
+      "zh_correct": false,
+      "en_correct": true,
+      "anchor_satisfied": false
+    },
+    {
+      "id": 289,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    },
+    {
+      "id": 292,
+      "zh_pred": "neutral",
+      "en_pred": "neutral",
+      "zh_true": "neutral",
+      "en_true": "neutral",
+      "consistent": true,
+      "zh_correct": true,
+      "en_correct": true,
+      "anchor_satisfied": true
+    }
+  ],
+  "inconsistent_ids": [
+    283
+  ]
+}
